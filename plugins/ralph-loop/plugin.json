@@ -1,0 +1,20 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "ralph-loop",
+  "version": "0.1.0",
+  "description": "A sequential, reviewable Ralph workflow with curated engineering and design skills, ticket-only audits, and quality gates.",
+  "author": {
+    "name": "danantalio",
+    "url": "https://github.com/danantalio"
+  },
+  "homepage": "https://github.com/danantalio/rambling-penguin-loop",
+  "repository": "https://github.com/danantalio/rambling-penguin-loop",
+  "license": "MIT",
+  "keywords": [
+    "ralph",
+    "copilot",
+    "engineering",
+    "design",
+    "quality"
+  ]
+}

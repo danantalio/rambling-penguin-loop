@@ -1,0 +1,33 @@
+{
+  "name": "rambling-penguin-loop",
+  "metadata": {
+    "description": "A sequential, quality-gated Ralph workflow for GitHub Copilot",
+    "version": "0.1.0"
+  },
+  "owner": {
+    "name": "danantalio",
+    "url": "https://github.com/danantalio"
+  },
+  "plugins": [
+    {
+      "name": "ralph-loop",
+      "description": "A fresh-context Copilot loop with sequential PR layers, ticket-only audits, and fail-closed quality gates.",
+      "version": "0.1.0",
+      "author": {
+        "name": "danantalio",
+        "url": "https://github.com/danantalio"
+      },
+      "repository": "https://github.com/danantalio/rambling-penguin-loop",
+      "homepage": "https://github.com/danantalio/rambling-penguin-loop",
+      "license": "MIT",
+      "keywords": [
+        "ralph",
+        "copilot",
+        "ticket-workflow",
+        "quality-gates",
+        "pr-stacks"
+      ],
+      "source": "./plugins/ralph-loop"
+    }
+  ]
+}
